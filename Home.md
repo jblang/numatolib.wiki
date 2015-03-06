@@ -1,1 +1,1 @@
-Welcome to the numatolib wiki!
+Welcome to the numatolib wiki! Please select a page on the right.
