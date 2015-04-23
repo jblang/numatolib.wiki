@@ -1,4 +1,4 @@
-In rare cases, it's possible to brick the Elbert by uploading an invalid bitfile.  I am not sure exactly what I did wrong, but it involved a few typos in my code as well as an incorrectly adding the UCF file to the project. Anything that causes the FGPA to output a signal on P129, which is connected to the PIC microcontroller's clock, will potentially disrupt it and prevent reprogramming.
+In rare cases, it's possible to brick the Elbert by uploading an invalid bitfile.  I am not sure exactly what I did wrong, but it involved a few typos in my code as well as incorrectly adding the UCF file to the project. Anything that causes the FGPA to output a signal on P129, which is connected to the PIC microcontroller's clock, will potentially disrupt it and prevent reprogramming.
  
 I managed to recover the board by connecting the FPGA's PROG_B pin to GND through a resistor. It's possible to plug one leg of the resistor into a the GND on a GPIO connector and wedge the other leg against the PROG_B pin, which is the bottom pin on the left side of the FPGA, like this:
 
