@@ -5,4 +5,4 @@ If this happens to you, there is hope. Connecting the FPGA's PROG_B pin to GND t
 <img border="0" src="http://2.bp.blogspot.com/-4-9egBH6GW0/VOLeGlGlipI/AAAAAAAABAs/CM2v9s7iZEs/s1600/FullSizeRender.jpg"/>
 
  
-Now plug in the USB cable while the resistor is still pulling PROG_B to ground.  The PIC should initialize normally and the COM port will come back so that you will be able to reprogram the board with the example bin file provided by Numato.  You can prevent the FPGA from outputting anything on the clock pin by adding `CONFIG PROHIBIT = P129;` to your ucf file.  After fixing any remaining problems with your design, reprogram the board and it should work correctly.  
+Now plug in the USB cable while the resistor is still pulling PROG_B to ground.  The PIC should initialize normally and the COM port will come back so that you will be able to reprogram the board with the example bin file provided by Numato.  After fixing any problems with your design, reprogram the board and it should work correctly.   If in doubt, try to reprogram the FPGA with a known working design, like the one built by numatolib.
