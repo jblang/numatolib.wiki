@@ -1,4 +1,4 @@
-Here are some nodes on using the various peripherals provided by Elbert V2 and Mimas V2. The source code for these peripherals is in this repository.<br />
+Here are some notes on using the various peripherals provided by Elbert V2 and Mimas V2. The source code for these peripherals is in this repository.<br />
 <h2>
 Switches, Buttons, and LEDs</h2>
 The switches, buttons, and LEDs are fairly self-explanatory. &nbsp;The only tricky part is that the switches and buttons use a pullup resistor so that the signal from them is high when they are off, and low when they are on. &nbsp;The Numato tutorial mentioned above covers wiring up a push button with an LED.<br />
